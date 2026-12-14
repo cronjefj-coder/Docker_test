@@ -1,0 +1,77 @@
+body {
+
+  background-color: #80E089;  
+
+}
+
+.menu {
+
+  font-family: Tahoma, Arial;
+  
+  font-size: 16px;
+
+  background-color: #2E1EA2;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px;
+
+  width: 150px;
+
+}
+
+ul {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+}
+
+.links {
+
+  font-family: Calibri, Arial;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  color: #4C4092;
+
+}
+
+p {
+
+  color: #2E218B;
+
+  font-family: Tahoma;
+
+  font_size: 16px;
+
+}
+
+h2 {
+
+  font-family: Tahoma;
+
+  font-size: 25px;
+
+  color: #2E218B;
+
+  font-weight: bold;
+
+}
+
+h3 {
+
+  font-family: Tahoma;
+
+  font-size: 18px;
+
+  color: #2E218B;
+
+}
